@@ -1,0 +1,4 @@
+# ignoring backups from kicad PCB files
+**/*-backups/
+# ignoring backup in sample data set (41_NMR_Experiments)
+*-backup.*

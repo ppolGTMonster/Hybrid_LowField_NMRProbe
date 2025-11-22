@@ -1,0 +1,195 @@
+﻿
+SetupTitle, Crss_Pavel
+ApplicationTest, Crss (N1272A), Public
+TestParameter, Name, VGS, Frequency, VDSStart, VDSStop, SweepOutput, LinearNOS, Hold, Delay, ACGuard, OscLevel, NPLC, PhaseCompensation, SweepDirection, DischargingDelay, InCaseOfBreakdown
+TestParameter, Value, 0, 100000, 0.1, 1000, LOG10, 400, 0, 0, 1, 0.03, 1, 0, Single, 1, 1
+DutParameter, Name, CrssMinYAxis, CrssMaxYAxis
+DutParameter, Value, 1E-11, 1E-07
+MetaData, TestRecord.EntryPoint, true
+MetaData, TestRecord.RecordTime, 07/03/2025 17:46:30
+MetaData, TestRecord.TestTarget,  T1=31.5,T2=31.5,T1-T2=0 deg C
+MetaData, TestRecord.IterationIndex, 1
+MetaData, TestRecord.Preservation, true
+MetaData, TestRecord.Flag, 
+MetaData, TestRecord.Remarks, 
+MetaData, TestRecord.LinkKey, 6bd20ca9-2cbc-4f25-905a-820620ef54a7
+MetaData, TestRecord.Parameters, 
+AnalysisSetup, Analysis.Setup.Vector.Graph.Enabled, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.ActiveYAxis, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.LeftYAxis, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.RightYAxis, -1
+AnalysisSetup, Analysis.Setup.Vector.Graph.XAxis.Name, VDS
+AnalysisSetup, Analysis.Setup.Vector.Graph.XAxis.GroupName, 
+AnalysisSetup, Analysis.Setup.Vector.Graph.XAxis.RunTimeAutoScale, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.XAxis.Unit, V
+AnalysisSetup, Analysis.Setup.Vector.Graph.XAxis.Scale, Log
+AnalysisSetup, Analysis.Setup.Vector.Graph.XAxis.Left, 0.1
+AnalysisSetup, Analysis.Setup.Vector.Graph.XAxis.Right, 1000
+AnalysisSetup, Analysis.Setup.Vector.Graph.YAxis.Name, Capacitance
+AnalysisSetup, Analysis.Setup.Vector.Graph.YAxis.GroupName, 
+AnalysisSetup, Analysis.Setup.Vector.Graph.YAxis.RunTimeAutoScale, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.YAxis.Unit, F
+AnalysisSetup, Analysis.Setup.Vector.Graph.YAxis.Scale, Log
+AnalysisSetup, Analysis.Setup.Vector.Graph.YAxis.Bottom, 1E-11
+AnalysisSetup, Analysis.Setup.Vector.Graph.YAxis.Top, 1E-07
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Marker.Enabled, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Marker.Interpolation, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Marker.Index, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Marker.Step, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Cursor.Enabled, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Cursor.Active, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Cursor.NormalX, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Cursor.NormalY, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Enabled, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Active, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Fix, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Type, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.YAxisIndex, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.LastIndex, -1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.LastStep, -1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Cursor1.Enabled, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Cursor1.Active, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Cursor1.NormalX, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Cursor1.NormalY, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Cursor2.Enabled, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Cursor2.Active, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Cursor2.NormalX, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Cursor2.NormalY, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line1.Gradient, 
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Enabled, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Active, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Fix, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Type, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.YAxisIndex, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.LastIndex, -1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.LastStep, -1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Cursor1.Enabled, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Cursor1.Active, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Cursor1.NormalX, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Cursor1.NormalY, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Cursor2.Enabled, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Cursor2.Active, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Cursor2.NormalX, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Cursor2.NormalY, 0.5
+AnalysisSetup, Analysis.Setup.Vector.Graph.Operation.Line2.Gradient, 
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.BackgroundColor, -1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.TextColor, -16777216
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.GridColor, -3618616
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.LineColor, -65336
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Var2LabelColor, -11513776
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.ChangeToColor, -24416
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.GridStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.LineStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Var2LabelStyle, Adjacent
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y1.Visible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y1.PlotColor, -16777036
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y1.Thickness, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y1.PlotStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y2.Visible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y2.PlotColor, -39936
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y2.Thickness, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y2.PlotStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y3.Visible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y3.PlotColor, -16731136
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y3.Thickness, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y3.PlotStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y4.Visible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y4.PlotColor, -8892376
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y4.Thickness, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y4.PlotStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y5.Visible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y5.PlotColor, -65536
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y5.Thickness, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y5.PlotStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y6.Visible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y6.PlotColor, -14336
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y6.Thickness, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y6.PlotStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y7.Visible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y7.PlotColor, -6946586
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y7.Thickness, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y7.PlotStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y8.Visible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y8.PlotColor, -16733546
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y8.Thickness, 1
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Plots.Y8.PlotStyle, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Text.AxisTitle.FontName, Tahoma
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Text.AxisTitle.RelativeSize, Medium
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Text.AxisTitle.Size, 7
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Text.ScaleText.FontName, Tahoma
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Text.ScaleText.RelativeSize, Medium
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Text.ScaleText.Size, 7
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Text.Legend.FontName, Tahoma
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Text.Legend.RelativeSize, Medium
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Text.Legend.Size, 7
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Scale.LogTickedDecadeCount, 6
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.LogoVisible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.GridVisible, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.SetupSummaryVisible, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.ChangeColorEnabled, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.MinorTicksValueVisible, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.CursorFormat, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.CursorDigits, 6
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.MarkerFormat, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.MarkerDigits, 6
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.InterceptFormat, 0
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.InterceptDigits, 6
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.Var2LabelVisible, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.ParametersVisible, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.GridNumberFixity, false
+AnalysisSetup, Analysis.Setup.Vector.Graph.Preference.AddsVerticalMargin, true
+AnalysisSetup, Analysis.Setup.Vector.Graph.Notes, 
+AnalysisSetup, Analysis.Setup.Vector.Graph.SetupInfo, 		0	0	0
+AnalysisSetup, Analysis.Setup.Vector.List.Datum.Name, VDS, Crss, G, ID, VGS, IG
+AnalysisSetup, Analysis.Setup.Vector.List.Datum.Unit, V, F, S, A, V, A
+AnalysisSetup, Analysis.Setup.Scalar.Datum.Name, Frequency
+AnalysisSetup, Analysis.Setup.Scalar.Datum.Value, 100000
+AnalysisSetup, Analysis.Setup.Scalar.Datum.Unit, Hz
+AnalysisSetup, Analysis.Setup.Preference.GraphVisible, true
+AnalysisSetup, Analysis.Setup.Preference.ListVisible, true
+AnalysisSetup, Analysis.Setup.Preference.ScalarVisible, true
+AnalysisSetup, Analysis.Setup.Title, Crss
+Dimension1, 41, 41, 41, 41, 41, 41, 41, 41, 41, 41
+Dimension2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1
+DataName, Frequency, VGSSet, IG, ID, VDSSet, Crss, G, VGS, VDS, Capacitance
+DataValue, 100000, 0, 7.0000000000000007E-07, -3.9E-07, 0.1005, 6.41258E-10, 2.6590099999999997E-06, -0.07, 0.1395, 6.41258E-10
+DataValue, 100000, 0, 1.1E-06, -3.6E-07, 0.126, 6.3477000000000007E-10, 2.56609E-06, -0.11, 0.162, 6.3477000000000007E-10
+DataValue, 100000, 0, 1.0000000000000002E-06, -3.4000000000000003E-07, 0.159, 6.2563300000000007E-10, 2.40747E-06, -0.10000000000000002, 0.193, 6.2563300000000007E-10
+DataValue, 100000, 0, 8.0000000000000007E-07, -3.4000000000000003E-07, 0.201, 6.14818E-10, 2.3362899999999997E-06, -0.08, 0.23500000000000001, 6.14818E-10
+DataValue, 100000, 0, 9.0000000000000007E-07, -3.5E-07, 0.252, 6.02476E-10, 2.26247E-06, -0.090000000000000011, 0.287, 6.02476E-10
+DataValue, 100000, 0, 7.0000000000000007E-07, -3.4000000000000003E-07, 0.318, 5.85032E-10, 2.14668E-06, -0.07, 0.352, 5.85032E-10
+DataValue, 100000, 0, 5.0000000000000008E-07, -3.4000000000000003E-07, 0.4005, 5.64505E-10, 2.01731E-06, -0.05000000000000001, 0.4345, 5.64505E-10
+DataValue, 100000, 0, 3.0000000000000004E-07, -3.4000000000000003E-07, 0.504, 5.3716200000000005E-10, 1.9689999999999997E-06, -0.030000000000000002, 0.538, 5.3716200000000005E-10
+DataValue, 100000, 0, 6.0000000000000008E-07, -3.1E-07, 0.633, 5.0377800000000008E-10, 1.8789E-06, -0.060000000000000005, 0.664, 5.0377800000000008E-10
+DataValue, 100000, 0, 9.0000000000000007E-07, -3.5E-07, 0.798, 4.6154000000000004E-10, 1.77055E-06, -0.090000000000000011, 0.83300000000000007, 4.6154000000000004E-10
+DataValue, 100000, 0, 9.0000000000000007E-07, -3.4000000000000003E-07, 1.0035, 4.0566300000000005E-10, 1.69521E-06, -0.090000000000000011, 1.0375, 4.0566300000000005E-10
+DataValue, 100000, 0, 1.3E-06, -3.2E-07, 1.2630000000000001, 3.2941900000000003E-10, 1.6457E-06, -0.13, 1.2950000000000002, 3.2941900000000003E-10
+DataValue, 100000, 0, 1.0000000000000002E-06, -3.3E-07, 1.59, 2.2409800000000002E-10, 1.44889E-06, -0.10000000000000002, 1.623, 2.2409800000000002E-10
+DataValue, 100000, 0, 1.1E-06, -2.9000000000000003E-07, 2.0025, 1.35142E-10, 1.81322E-07, -0.11, 2.0315, 1.35142E-10
+DataValue, 100000, 0, 1.0000000000000002E-06, -3E-07, 2.52, 1.1718800000000002E-10, -2.1887999999999999E-07, -0.10000000000000002, 2.55, 1.1718800000000002E-10
+DataValue, 100000, 0, 1.0000000000000002E-06, -2.6E-07, 3.1725, 1.0656200000000001E-10, -2.36115E-07, -0.10000000000000002, 3.1984999999999997, 1.0656200000000001E-10
+DataValue, 100000, 0, 8.0000000000000007E-07, -2.2E-07, 3.993, 9.69941E-11, -2.23165E-07, -0.08, 4.015, 9.69941E-11
+DataValue, 100000, 0, 1.0000000000000002E-06, -2E-07, 5.0265, 8.68803E-11, -2.0421999999999999E-07, -0.10000000000000002, 5.0465, 8.68803E-11
+DataValue, 100000, 0, 9.0000000000000007E-07, -1.9E-07, 6.327, 7.59658E-11, -1.9614199999999998E-07, -0.090000000000000011, 6.346, 7.59658E-11
+DataValue, 100000, 0, 1.1E-06, -1E-07, 7.9635, 6.51521E-11, -1.88547E-07, -0.11, 7.9735, 6.51521E-11
+DataValue, 100000, 0, 1.0000000000000002E-06, -5E-08, 10.0245, 5.2985599999999996E-11, -1.76175E-07, -0.10000000000000002, 10.0295, 5.2985599999999996E-11
+DataValue, 100000, 0, 8.0000000000000007E-07, 4E-08, 12.6195, 4.03688E-11, -1.54671E-07, -0.08, 12.6155, 4.03688E-11
+DataValue, 100000, 0, 5.0000000000000008E-07, 1.6E-07, 15.885, 1.76661E-11, -1.2130299999999998E-07, -0.05000000000000001, 15.869, 1.76661E-11
+DataValue, 100000, 0, 6.0000000000000008E-07, 2.6E-07, 19.995, 1.44076E-11, -1.0184099999999999E-07, -0.060000000000000005, 19.969, 1.44076E-11
+DataValue, 100000, 0, 7.0000000000000007E-07, 4.3E-07, 25.1685, 1.26311E-11, -9.3818400000000008E-08, -0.07, 25.125500000000002, 1.26311E-11
+DataValue, 100000, 0, 6.0000000000000008E-07, 6.4E-07, 31.6815, 1.13431E-11, -8.21904E-08, -0.060000000000000005, 31.6175, 1.13431E-11
+DataValue, 100000, 0, 5.0000000000000008E-07, 9.2E-07, 39.8805, 1.03048E-11, -7.3635700000000009E-08, -0.05000000000000001, 39.7885, 1.03048E-11
+DataValue, 100000, 0, 6.0000000000000008E-07, 1.22E-06, 50.2005, 9.44658E-12, -6.19888E-08, -0.060000000000000005, 50.0785, 9.44658E-12
+DataValue, 100000, 0, 7.0000000000000007E-07, 1.66E-06, 63.1905, 8.6927600000000014E-12, -5.46366E-08, -0.07, 63.0245, 8.6927600000000014E-12
+DataValue, 100000, 0, 6.0000000000000008E-07, 2.15E-06, 79.542, 8.02691E-12, -4.9242600000000004E-08, -0.060000000000000005, 79.327, 8.02691E-12
+DataValue, 100000, 0, 5.0000000000000008E-07, 2.89E-06, 100.125, 7.43117E-12, -4.4732E-08, -0.05000000000000001, 99.836, 7.43117E-12
+DataValue, 100000, 0, 9.0000000000000007E-07, 3.6900000000000002E-06, 126.03450000000001, 6.8919200000000008E-12, -3.8641400000000003E-08, -0.090000000000000011, 125.66550000000001, 6.8919200000000008E-12
+DataValue, 100000, 0, 7.0000000000000007E-07, 4.8E-06, 158.6475, 6.4078900000000005E-12, -3.0945000000000003E-08, -0.07, 158.16750000000002, 6.4078900000000005E-12
+DataValue, 100000, 0, 9.0000000000000007E-07, 6.07E-06, 199.701, 5.96921E-12, -2.7172E-08, -0.090000000000000011, 199.094, 5.96921E-12
+DataValue, 100000, 0, 8.0000000000000007E-07, 7.82E-06, 251.376, 5.5692400000000006E-12, -2.28571E-08, -0.08, 250.594, 5.5692400000000006E-12
+DataValue, 100000, 0, 9.0000000000000007E-07, 9.91E-06, 316.425, 5.22172E-12, -1.9289500000000002E-08, -0.090000000000000011, 315.434, 5.22172E-12
+DataValue, 100000, 0, 7.0000000000000007E-07, 1.266E-05, 398.3055, 4.9059000000000007E-12, -1.7636400000000002E-08, -0.07, 397.0395, 4.9059000000000007E-12
+DataValue, 100000, 0, 9.0000000000000007E-07, 1.604E-05, 501.375, 4.6304300000000005E-12, -1.5811800000000002E-08, -0.090000000000000011, 499.771, 4.6304300000000005E-12
+DataValue, 100000, 0, 8.0000000000000007E-07, 2.041E-05, 631.1145, 4.37985E-12, -1.09749E-08, -0.08, 629.0735, 4.37985E-12
+DataValue, 100000, 0, 9.0000000000000007E-07, 2.601E-05, 794.427, 4.16936E-12, -1.29784E-08, -0.090000000000000011, 791.826, 4.16936E-12
+DataValue, 100000, 0, 4.0000000000000003E-07, 3.312E-05, 1000.0005, 3.9842500000000005E-12, -1.05238E-08, -0.04, 996.6885, 3.9842500000000005E-12
