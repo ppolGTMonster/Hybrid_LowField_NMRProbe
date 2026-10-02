@@ -1,0 +1,114 @@
+(footprint "PVG5A"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 8.89 -12.676 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "3fdba9be-16fd-4611-ad98-0ea17f41fb50")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "PVG5A"
+		(at 8.89 -11.176 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "dee2cbee-1dba-488b-99bd-470e5472a7ba")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 8.89 -12.176 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ecbc0c7e-ae77-498f-bc49-e54f386ac89a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 8.89 -12.176 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0175ba14-3abc-46ad-8f41-0bcb98a33635")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 8.89 -12.176 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "27d1d76d-0a70-42a3-b97d-cac705de67cc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -2.4 -1.468)
+		(end 2.4 2.032)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "9f1068d7-376b-401a-85d2-1fe99803c4f4")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 14.986 -14.986 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "2af68ce1-006f-46d8-8478-6ac88984bbe5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.25 1.925)
+		(size 1.3 1.6)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "7d927b60-ab48-41a7-a9e3-b37c769d166d")
+	)
+	(pad "2" smd rect
+		(at 0 -1.45)
+		(size 2 1.6)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "07fcd790-d33a-48be-895e-f3745ab95829")
+	)
+	(pad "3" smd rect
+		(at 1.25 1.925)
+		(size 1.3 1.6)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "21f6a00a-8dea-434f-8239-dccf67981417")
+	)
+)

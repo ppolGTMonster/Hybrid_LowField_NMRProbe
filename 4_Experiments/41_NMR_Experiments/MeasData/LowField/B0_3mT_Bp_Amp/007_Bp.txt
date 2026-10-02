@@ -1,0 +1,59 @@
+Sequence_1.1
+6/23/2025
+12:34:42 PM
+--------------------
+Sequence	PfUsch
+Waveform type	sinc
+Num Bp Pulses	0
+Prepulse	0
+Bp evo	0
+IR	0
+Avgs	1
+num
+Dummys	0
+Num Echos	1
+Bp_Pulse Amp	1.480
+Bp Evo	0.000
+Sample Rate 2	20000.000
+Tip_Pulse Amp	10.000000
+Block 1 (ms)	2000.000
+Block 2	100.000
+Block 3	6000.000
+Block 4	0.050
+Block 5	0.050
+Block 6	500.000
+Block 7	10.000
+tp_init	5.000
+tp_ramp	10.000
+tp_end	5.000
+t_echo/2	200.000
+t_evo_IR	10000.000
+t_tip_ramp	0.000
+t_seq	0.000
+--------------------
+Sweep variable	none
+sw steps	1
+sw start	1.000000
+sw stop	2.000000
+log	0
+alt	1
+--------------------
+Number of samples	1000000
+Sample Rate	2000000
+Start Delay DAQ	0.001000
+Range Readout	5.000000
+--------------------
+Ap	0.002500
+MI	0.000000
+LI	0.000000
+Lp	0.000001
+VPhi	0.450000
+--------------------
+Comment:
+23.6.25
+3mT Sensor
+FE2 Gain 800mV
+B0 1376.2mA
+Bp 22A
+PowerNT Erdung Minuspol
+
